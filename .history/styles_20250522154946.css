@@ -1,0 +1,26 @@
+body {
+    margin: auto;
+    
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 30px;
+}
+
+nav ul {
+    list-style-type: none;
+    text-decoration: none;
+    float: right;
+
+}
+
+li {
+    display: inline;
+    padding: 5px;
+}
+
+#tim{
+    text-align: left;
+    margin-top: 100px;  
+    margin-left: 100px;
+    margin-right: 100px;
+    font-size: 2px;
+}
